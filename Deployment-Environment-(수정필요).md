@@ -1,3 +1,5 @@
+# Ohsool Deployment Environment
+
 ![](https://ohsool-storage.s3.ap-northeast-2.amazonaws.com/github-wiki/%EB%B0%B0%ED%8F%AC%ED%99%98%EA%B2%BD.png)
 
 
@@ -27,10 +29,14 @@ $ cat codedeploy-agent-deployments.log
 <br>
 
 
-## SNS Lambda Setting (Runtime: Node.js 14.x)
+## SNS Lambda Setting
 
-<summary> Lambda Code Source </summary>
+### Runtime Version
+* Node.js 14.x
+
+### Lambda Code Source 
 <details>
+<summary> view details </summary>
 
 ```javascript
 const services = process.env.SERVICES;  //Slack service
@@ -202,6 +208,8 @@ exports.handler = function(event, context) {
 ```
 
 </details>
+
+<br>
 
 ## Mongo DB 
 
