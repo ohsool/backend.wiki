@@ -22,20 +22,20 @@
 ex) 취향이 **Bock** 인 사람이 **Lager** 맥주를 평가할 때<br>
 → Lager 맥주의 avgRate를 가지고 온다<br>
 → **avgRate["Bock"][0]** 은 Bock 취향의 사람이 Lager를 판단한 평균 평점, **avgRate["Bock"][1]** 은 Bock 취향의 사람이 Lager를 판단한 개수<br>
-→ avgRate["Bock"][0] = (( 원래 평균 평점 * 개수 ) + 이번에 들어온 평점 ) / ( 개수 + 1 )
-→ avgRate["Bock"][1] = 개수 + 1<br>
+→ `avgRate["Bock"][0] = (( 원래 평균 평점 * 개수 ) + 이번에 들어온 평점 ) / ( 개수 + 1 )`<br>
+→ `avgRate["Bock"][1] = 개수 + 1<br>`
 
 ### 맥주 도감 수정시
 ex) 취향이 **Bock** 인 사람이 **Lager** 맥주 평가한 것을 수정할 때<br>
 → Lager 맥주의 avgRate를 가지고 온다<br>
-→ avgRate["Bock"][0] = (( 원래 평균 평점 * 개수 ) - 원래 평점 + 이번에 들어온 평점 ) / 개수
-→ avgRate["Bock"][1] = 개수<br>
+→ `avgRate["Bock"][0] = (( 원래 평균 평점 * 개수 ) - 원래 평점 + 이번에 들어온 평점 ) / 개수`<br>
+→ `avgRate["Bock"][1] = 개수<br>`
 
 ### 맥주 도감 삭제시
 ex) 취향이 **Bock** 인 사람이 **Lager** 맥주 평가한 것을 삭제할 때<br>
 → Lager 맥주의 avgRate를 가지고 온다<br>
-→ avgRate["Bock"][0] = (( 원래 평균 평점 * 개수 ) - 원래 평점 ) / ( 개수 - 1 )
-→ avgRate["Bock"][1] = 개수 - 1<br>
+→ `avgRate["Bock"][0] = (( 원래 평균 평점 * 개수 ) - 원래 평점 ) / ( 개수 - 1 )`<br>
+→ `avgRate["Bock"][1] = 개수 - 1<br>`
 
 
 <br><br>
@@ -43,6 +43,16 @@ ex) 취향이 **Bock** 인 사람이 **Lager** 맥주 평가한 것을 삭제할
 Beer Schema에는 두 개의 장소 제보 리스트가 존재한다.<br>
 - location_report: Array<Array<String>>: 제보받은 장소 (실제로 사용되지는 않음)
 - location: Array<Array<String>>: 3번 이상 제보받은 장소 (실제로 사용됨)
+
+### 장소 제보시
+ex) 한 유저가 **칭다오** 맥주 구매한 곳을 **CU 홍대 학사점** 으로 등록하려고 할 때<br>
+프론트에서 `장소 이름, 장소 주소, 장소 url, 장소 제보한 유저 id`를 보내준다<br>
+→ 칭다오 맥주의 location 배열을 다 보며 이미 그 장소를 우리 사이트에서 사용중인지 검사한다<br>
+  → (사용중이라면) 이미 제보된 장소라고 에러 메세지를 보낸다<br>
+  → (사용중이지 않다면) location_report 배열을 다 보며 몇 번 제보된 내용인지 검사한다<br>
+    → (이미 이 장소를 제보한 유저라면) 이미 이 장소를 제보했다는 에러 메세지를 보낸다<br>
+    → (2번 이상 제보 되었다면) locaion_report 배열에 제보된 내용을 모두 지우고 location 배열로 옮긴다<br>
+    → (2번 이상 제보되지 않았다면) location_report 배열에 제보된 장소를 넣는다<br>
 
 <br><br>
 # 맥주 및 해시태그 검색하기
