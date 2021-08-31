@@ -1,8 +1,6 @@
 # Ohsool Deployment Environment
 
-![](https://www.notion.so/2021-08-31-1-90539e859e3446f88cdc5f8387d0ce68#23a7756c57f4410d80071ab80f44d509)
-
-![](https://www.notion.so/2021-08-31-1-90539e859e3446f88cdc5f8387d0ce68#23a7756c57f4410d80071ab80f44d509)
+![](https://ohsool-storage.s3.ap-northeast-2.amazonaws.com/github-wiki/%EB%B0%B0%ED%8F%AC%ED%99%98%EA%B2%BD.png)
 
 ## EC2 Instance (Amazon Linux AMI) Settings
 
