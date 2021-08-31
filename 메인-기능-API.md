@@ -86,5 +86,9 @@ Cloud DB(mongo atlas) 를 사용중이기 때문에 API 안에서 DB를 많이 �
 <br><br>
 # 비밀번호 찾기
 유저가 이메일은 기억이 나는데 비밀번호가 기억이 안 나는 경우에는 비밀번호 찾기를 할 수 있다<br>
-<br>
-<br>
+하지만 유저의 비밀번호를 그대로 알려주는 것은 위험하다<br>
+그렇기 때문에 유저의 이메일로 새롭게 만들어진 랜덤한 비밀번호를 보내준다<br>
+사용자의 비밀번호는 그것으로 초기화되고, 그 비밀번호로 새롭게 로그인 한 후 비밀번호를 수정하면 된다<br>
+
+![비밀번호 초기화](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/ec4ff45c-b395-400f-beaa-426f39065f34/Screen_Shot_2021-08-31_at_3.25.50_PM.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210831%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210831T062604Z&X-Amz-Expires=86400&X-Amz-Signature=d2906c1e60643db22ed2750a0179a92081be27c0cff35bd35b1aa7a78c624118&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Screen%2520Shot%25202021-08-31%2520at%25203.25.50%2520PM.png%22)
+
