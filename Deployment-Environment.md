@@ -2,6 +2,7 @@
 
 ![](https://www.notion.so/2021-08-31-1-90539e859e3446f88cdc5f8387d0ce68#23a7756c57f4410d80071ab80f44d509)
 
+![](https://www.notion.so/2021-08-31-1-90539e859e3446f88cdc5f8387d0ce68#23a7756c57f4410d80071ab80f44d509)
 
 ## EC2 Instance (Amazon Linux AMI) Settings
 
