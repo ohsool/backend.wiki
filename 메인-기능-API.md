@@ -56,14 +56,32 @@ ex) 한 유저가 **칭다오** 맥주 구매한 곳을 **CU 홍대 학사점** 
 
 <br><br>
 # 맥주 및 해시태그 검색하기
-Cloud DB(mongo atlas) 를 사용중이기 때문에 API 안에서 DB를 많이 접근할 수록 속도가 많이 느려진다.<br>
-특히 자동완성 검색의 경우, 키보드가 눌릴 때마다 API를 사용하기 때문에 검색 속도가 매우 느려진다.<br>
+### 맥주, 맥주 카테고리 검색
+1. 검색어에 있는 모든 띄어쓰기를 지워준다
+2. 영어라면 모두 소문자로 바꿔 준다
+3. DB의 맥주, 맥주 카테고리 이름들과 비교한다
+<br><br>
+### 해시태그 검색
+1. 서버 시작시 모든 맥주에 있는 해시태그를 하나씩 hashtags Arrays에 넣는다
+2. 다음 맥주에 해시태그를 넣으려는데 이미 hashtags 안에 있다면 넣지 않고 그냥 지나간다
+→ hashtags Array에는 unique한 hashtag들만 들어간다
+
 <br>
+Cloud DB(mongo atlas) 를 사용중이기 때문에 API 안에서 DB를 많이 접근할 수록 속도가 많이 느려진다<br>
+특히 자동완성 검색의 경우, 키보드가 눌릴 때마다 API를 사용하기 때문에 검색 속도가 매우 느려진다<br>
+그렇기 때문에 서버가 시작할 때마다 beers, beerCategories, hashtags 라는 Array형 변수에 DB에 있는 값들을 모두 넣어둔다<br>
+검색 속도의 엄청난 향상!!
+<br><br>
+그러나, 실제 검색시 서버가 켜질 때의 정보만을 가지고 있게 된다
+
+### 해결 방안
+한 글자씩 누를 때마다 결과값이 바뀌는 API는 처음 저장한 데이터를 사용,<br>
+엔터를 누를 때 나오는 결과값을 주는 API는 실제로 DB에서 검색한 데이터를 사용하면 된다<br>
+
+### 결과
+![결과](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/2d66ffa1-9057-4d04-a0c8-54bf5becc123/Screen_Shot_2021-08-31_at_3.18.07_PM.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210831%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210831T061821Z&X-Amz-Expires=86400&X-Amz-Signature=0347ecea1dd241e085286a8fd5ecd52f75b9a822f50190d4df14102bd9df0d4b&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Screen%2520Shot%25202021-08-31%2520at%25203.18.07%2520PM.png%22)
 <br>
-<br>
-<br>
-<br>
-<br> 
+587ms -> 48ms. 속도 90% 이상 단축<br> 
 
 <br><br>
 # 비밀번호 찾기
