@@ -1,6 +1,7 @@
 
 ![](https://ohsool-storage.s3.ap-northeast-2.amazonaws.com/github-wiki/%EB%B0%B0%ED%8F%AC%ED%99%98%EA%B2%BD.png)
 
+
 ## EC2 Type
 
 |  |  | 
@@ -8,6 +9,8 @@
 | Type | t2.micro | 
 | vCPU | 1 | 
 | Memory(GiB) | 1 | 
+
+
 
 
 ## EC2 Instance (Amazon Linux AMI) Settings
@@ -34,6 +37,22 @@ sudo ./install auto
 > \$ cd /opt/codedeploy-agent/deployment-root/deployxment-logs <br>
 $ cat codedeploy-agent-deployments.log
 <br>
+
+## Blue/Green를 이용한 무중단 배포
+
+* ​Blue/Green를 통해 신규 어플리케이션은 기존에 있던 EC2 서버가 아닌 신규 서버에 배포된다.
+* 이 때, 신규 서버는 Codedeploy를 통해 프로비저닝이 되고 지정된 로드 밸런서에 등록이 되어 트래픽을 전달 받는다.
+* 신규 서버에서의 배포가 안정적으로 완료가 되면 기존 EC2 서버는 지정된 로드 밸런서에 받고있던 트래픽이 차단된 후 터미네이트 된다.
+* 지정된 로드 밸러서는 리스너 포트와 프로토콜을 Auto Scaling Group에서 지정된 target group으로 설정하여 트래픽을 라우팅한다.
+
+> **프로비저닝**: 액세스 및 인증 권한, 서버를 가동하기 위한 설치 작업 등 필요한 리소스를 기반으로 네트워크에 사용될 서버를 설정하는 단계
+
+
+### 배포과정
+
+![](https://media.vlpt.us/images/ysong0504/post/89db59a9-2eb4-4bf8-b1df-cf75c8162a4f/image.png)
+
+
 
 
 ## SNS Lambda Setting
