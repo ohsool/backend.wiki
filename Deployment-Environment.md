@@ -55,6 +55,14 @@ $ cat codedeploy-agent-deployments.log
 
 ## SNS Lambda Setting
 
+### AWS Lambda란,
+* AWS에서 제공하는 서러비스 컴퓨팅 서비스
+* 별도의 서버 셋업없이 코드 실행 가능
+* Event Driven (또는 트리거) 형식으로 동작 (예. 오술에서는 Codedeploy와 SNS를 이용하여 람다가 실행된다.)
+
+
+
+
 ### Runtime Version
 * Node.js 14.x
 
