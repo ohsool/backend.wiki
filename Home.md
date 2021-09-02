@@ -1,6 +1,3 @@
-**Welcome to the ohsool-backend wiki!** <br>
-**오늘의술 wiki 오신 걸 환영합니다** 👋🏻
-
 # 🍺맥주계의 왓챠! 오늘의 술(ohsool) 주요 기능
 
 ## 🍺 로그인/회원가입 페이지
