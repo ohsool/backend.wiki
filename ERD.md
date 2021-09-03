@@ -1,1 +1,1 @@
-![erd](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/c479a60a-1e03-43e8-905c-e6db6ca5571e/Picture1.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210830%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210830T122121Z&X-Amz-Expires=86400&X-Amz-Signature=6b407eb4ee40c61b5068afc5c47a8c9b727a5e96571aadb4c3d3d78f75ca704c&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Picture1.png%22)
+![](https://ohsool-storage.s3.ap-northeast-2.amazonaws.com/github-wiki/erd_new.png)
