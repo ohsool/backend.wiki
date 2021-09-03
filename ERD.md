@@ -1,1 +1,1 @@
-![](https://ohsool-storage.s3.ap-northeast-2.amazonaws.com/github-wiki/erd_new.png)
+![](https://ohsool-storage.s3.ap-northeast-2.amazonaws.com/github-wiki/erd_new_new.png)
