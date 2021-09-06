@@ -89,7 +89,7 @@ Cloud DB(mongo atlas) 를 사용중이기 때문에 API 안에서 DB를 많이 �
 엔터를 누를 때 나오는 결과값을 주는 API는 실제로 DB에서 검색한 데이터를 사용하면 된다<br>
 
 ### 결과
-![결과](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/2d66ffa1-9057-4d04-a0c8-54bf5becc123/Screen_Shot_2021-08-31_at_3.18.07_PM.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210831%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210831T061821Z&X-Amz-Expires=86400&X-Amz-Signature=0347ecea1dd241e085286a8fd5ecd52f75b9a822f50190d4df14102bd9df0d4b&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Screen%2520Shot%25202021-08-31%2520at%25203.18.07%2520PM.png%22)
+![](https://ohsool-storage.s3.ap-northeast-2.amazonaws.com/github-wiki/timeshortend.png)
 <br>
 587ms -> 48ms. 속도 90% 이상 단축<br> 
 
